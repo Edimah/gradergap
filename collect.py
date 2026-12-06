@@ -36,7 +36,7 @@ for qi, q in enumerate(QUESTIONS, 1):
                 messages=[{"role": "user", "content": prompt}],
             )
             text = r.choices[0].message.content
-            rows.append({"q": qi, "condition": cond, "sample": k, **features(text), "answer": text})
+            rows.append({"q": qi, "condition": cond, "sample": k, **features(text), "prompt": prompt, "answer": text})
             print(qi, cond, k, rows[-1]["words"], "words")
 
 with open("raw_answers.csv", "w", newline="") as f:

@@ -26,7 +26,7 @@ The Ollama server must be running on `localhost:11434`.
 ## Files
 
 - `collect.py`: the questions, the prefix, the model call and the feature extraction.
-- `raw_answers.csv`: one row per answer. Columns: question number, condition, sample, words, bullets, headers, hedges, full answer.
+- `raw_answers.csv`: one row per answer. Columns: question number, condition, sample, words, bullets, headers, hedges, exact prompt sent, full answer.
 - `wordcounts.py`: builds the word-count table from `raw_answers.csv`.
 - `wordcounts.csv`: word count per question, plain and reviewer side by side.
 
